@@ -4,7 +4,7 @@ int main(){
     float balance=5000,amount;
     printf("enter PIN: ");
     scanf("%d",&pin);
-    if(pin!=1234){
+    if(pin!=123){
         printf("Incorrect pin");
         return 0;
     }
